@@ -1,0 +1,94 @@
+# Laravel specific
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+/storage/logs/*.log
+
+# Cache
+/bootstrap/cache/*.php
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+
+# Uploads (có thể giữ lại nếu cần)
+# /public/uploads/*
+# !/public/uploads/.gitkeep
+
+# Compiled assets (nếu sử dụng Laravel Mix)
+/public/css/app.css
+/public/js/app.js
+/public/mix-manifest.json
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+# Config files with sensitive data
+/config/database.php.local
+
+# PHPUnit
+/coverage
+.phpunit.cache
+
+# Composer
+composer.phar
+/vendor/
+
+# NPM/Yarn
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production build files
+/dist/
+/build/
+
+# CKEditor/CKFinder uploads
+/public/uploads/ck/
+/public/ckfinder/
+
+# Custom uploads folder
+/storage/app/public/uploads/

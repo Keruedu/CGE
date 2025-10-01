@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200"  height="600" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<rect width="60" height="30" fill="#da251d"/>
+<polygon style="-webkit-transform: scale(2) translateY(-7%);-moz-transform: scale(2) translateY(-7%);transform: scale(2) translateY(-7%);" points="15,4 11.47,14.85 20.71,8.15 9.29,8.15 18.53,14.85" fill="#ff0"/>
+</svg>

@@ -1,0 +1,49 @@
+#modal-delete .modal-header h4{
+	text-align: center;
+    width: 100%;
+    font-weight: bold;
+    font-size: 13px;
+    color: #FFF;
+}
+#modal-delete .modal-header{
+	background: #e7505a;
+    padding: 5px 0;
+}
+/*Product Create / Update*/
+.item-garelly{
+	width: 24%!important;
+}
+/*Cart Product*/
+.input-large{
+	width: 100%!important;
+}
+
+.select2-container .select2-selection--single{
+	border: 1px solid #ccc;
+}
+/*-------------------------------*/
+/*-------MODAL-------------------*/
+/*-------------------------------*/
+.modal .modal-header{
+    padding: 10px;
+    background-color: green;
+}
+.modal .modal-title{
+    font-size: 15px;
+    text-align: center;
+    width: 100%;
+    color: #FFF;
+}
+.modal .modal-body{
+    font-size: 13px;
+    text-align: center;
+}
+.modal .modal-footer{
+    padding: 5px 10px;
+}
+.modal .modal-footer .btn{
+    font-size: 13px;
+}
+.table-add-on td{
+	padding: 5px;
+}
